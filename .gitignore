@@ -1,0 +1,17 @@
+# --- Archivos generados (no se versionan) ---
+# Compilados
+*.class
+out/
+target/
+build/
+bin/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
