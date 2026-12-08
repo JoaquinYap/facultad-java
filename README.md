@@ -26,4 +26,4 @@ Cada carpeta se abre por separado en IntelliJ IDEA (o tu IDE preferido):
 
 ## Otros proyectos
 
-- [Mutant Detector API](https://github.com/JoaquinYap/Mutantes): API REST con Spring Boot, desplegada en Render, con tests y Docker.
+- [Mutant Detector API](https://github.com/JoaquinYap/mutant-detector-api): API REST con Spring Boot, desplegada en Render, con tests y Docker.
